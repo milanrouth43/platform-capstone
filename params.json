@@ -1,0 +1,5 @@
+[
+  { "Key": "BucketPrefix", "Value": "cnc-logs-2" },
+  { "Key": "Environment", "Value": "dev" },
+  { "Key": "OwnerEmail", "Value": "milan.hit23@gmail.com" }
+]

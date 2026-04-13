@@ -1,0 +1,11 @@
+name: "Basic Terraform Pipeline"
+
+on:
+  push:
+    branches: ["main"]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Pipeline working"
